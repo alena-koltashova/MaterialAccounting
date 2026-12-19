@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.course.materialaccounting'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ru.course.materialaccounting'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+// Compatibility task requested by some Android Studio/Gradle tooling versions.
+tasks.register("prepareKotlinBuildScriptModel") {
+    group = "ide"
+    description = "Compatibility task for Android Studio Gradle model import."
+}
